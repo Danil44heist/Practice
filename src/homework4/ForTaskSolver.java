@@ -20,7 +20,7 @@ public class ForTaskSolver {
         System.out.println(sum);
     }
 
-    public static void printMultiplyTabel(Scanner scanner) {
+    public static void printMultiplyTable(Scanner scanner) {
         int input = scanner.nextInt();
         for (int i = 1; i <= 10; i++) {
             System.out.println(input + " * " + i + " = " + input * i);
@@ -29,7 +29,8 @@ public class ForTaskSolver {
 
     public static boolean isPrime(Scanner scanner) {
         int number = scanner.nextInt();
-        boolean isPrime = true;
+        // при number <= 2 isPrime инициализируется false и цикл сразу завершается, т.к не выполняется условие для первой итерации
+        boolean isPrime = number > 1;
         for (int i = 2; i <= number-1; i++) {
             if (number % i == 0) {
                 isPrime = false;

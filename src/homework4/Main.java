@@ -10,7 +10,7 @@ public class Main {
         //System.out.println(IfElseTaskSolver.numberSign(scanner));
 
         //проверка метода опеределения наибольшего числа
-        //System.out.pri18ntln(IfElseTaskSolver.finaMax(scanner));
+        //System.out.println(IfElseTaskSolver.findMax(scanner));
 
         //проверка метода вывода оценки
         //System.out.println(IfElseTaskSolver.gradeDescription(scanner));
@@ -48,7 +48,7 @@ public class Main {
         //ForTaskSolver.sum1toN(scanner);
 
         //проверка метода вывода таблицы умножения
-        //ForTaskSolver.printMultiplyTabel(scanner);
+        //ForTaskSolver.printMultiplyTable(scanner);
 
         //проверка метода опеределения простого числа
         //System.out.println(ForTaskSolver.isPrime(scanner));
@@ -64,7 +64,7 @@ public class Main {
         //WhileTaskSolver.printEvenNumber(scanner);
 
         //проверка метода обратного отсчета до 1
-        //WhileTaskSolver.backwordPrint(scanner);
+        //WhileTaskSolver.backwardPrint(scanner);
 
         //проверка метода запрашивающего положительное число
         //DoWhileTaskSolver.requestPositiveNumber(scanner);
@@ -91,6 +91,6 @@ public class Main {
         //BreakAndContinueTaskSolver.printOnlyPositiveNumbers(scanner);
 
         //проверка метода который вовдит строки до команды stop
-        //BreakAndContinueTaskSolver.waitStopComand(scanner);
+        //BreakAndContinueTaskSolver.waitStopCommand(scanner);
     }
 }

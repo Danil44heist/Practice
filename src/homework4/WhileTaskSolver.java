@@ -25,7 +25,7 @@ public class WhileTaskSolver {
         }
     }
 
-    public static void backwordPrint(Scanner scanner) {
+    public static void backwardPrint(Scanner scanner) {
         int number  = scanner.nextInt();
         int i = 1;
         if (number >= 1) {

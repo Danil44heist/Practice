@@ -35,7 +35,8 @@ public class DoWhileTaskSolver {
     }
 
     public static int numberCounter(Scanner scanner) {
-        int n = scanner.nextInt();;
+        // беру модуль числа для обработки отрицательных чисел
+        int n = Math.abs(scanner.nextInt());;
         int count = 0;
         do {
             n = n / 10;

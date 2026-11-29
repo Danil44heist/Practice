@@ -48,6 +48,8 @@ public class SwitchTaskSolver {
             case 6, 7:
                 priceRub = "450 рублей";
                 break;
+            default:
+                priceRub = "Несуществующий день недели";
         }
         return priceRub;
     }

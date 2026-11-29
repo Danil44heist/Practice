@@ -27,14 +27,17 @@ public class BreakAndContinueTaskSolver {
     public static void printOnlyPositiveNumbers(Scanner scanner) {
         while (true) {
             int number = scanner.nextInt();
-            if (number <= 0) {
+            if (number == 0) {
+                break;
+            }
+            if (number < 0 ) {
                 continue;
             }
             System.out.println(number);
         }
     }
 
-    public static void waitStopComand(Scanner scanner) {
+    public static void waitStopCommand(Scanner scanner) {
         while (true) {
             String input = scanner.nextLine();
             if (input.equals("stop")) {

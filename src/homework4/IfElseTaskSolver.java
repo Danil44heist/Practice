@@ -15,7 +15,7 @@ public class IfElseTaskSolver {
         return numberSign;
     }
 
-    public static int finaMax(Scanner scanner) {
+    public static int findMax(Scanner scanner) {
         System.out.print("Введите первое число: ");
         int number1 = scanner.nextInt();
         System.out.print("Введите второе число: ");
