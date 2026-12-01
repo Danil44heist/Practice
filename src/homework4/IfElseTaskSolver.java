@@ -73,7 +73,7 @@ public class IfElseTaskSolver {
             grade = "Хорошо";
         } else if (result >= 60 && result <= 74) {
             grade = "Удовлетворительно";
-        } else if (result >= 0 && result <=60) {
+        } else if (result >= 0 && result < 60) {
             grade = "Неудовлетворительно";
         } else grade = "Некорректная количество баллов";
         return grade;

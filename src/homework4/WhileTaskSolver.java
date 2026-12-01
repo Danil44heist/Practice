@@ -27,9 +27,8 @@ public class WhileTaskSolver {
 
     public static void backwardPrint(Scanner scanner) {
         int number  = scanner.nextInt();
-        int i = 1;
         if (number >= 1) {
-            while (number >= i) {
+            while (number >= 1) {
                 System.out.println(number);
                 number--;
             }
