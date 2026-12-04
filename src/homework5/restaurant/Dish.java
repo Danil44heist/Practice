@@ -1,4 +1,5 @@
 package homework5.restaurant;
 
-public class Dish {
+public abstract class Dish {
+    abstract void getDescription();
 }

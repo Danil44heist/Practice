@@ -1,4 +1,5 @@
 package homework5.petSystem;
 
-public class Pet {
+public abstract class Pet {
+    abstract void eat();
 }

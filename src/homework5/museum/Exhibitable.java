@@ -1,5 +1,6 @@
 package homework5.museum;
 
-public interface Preservable {
+public interface Exhibitable {
+    void describe();
     void preserve();
 }

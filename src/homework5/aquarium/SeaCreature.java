@@ -1,4 +1,5 @@
 package homework5.aquarium;
 
-public class SeaCreature {
+public abstract class SeaCreature {
+    abstract void move();
 }

@@ -1,4 +1,5 @@
 package homework5.botanicalGarden;
 
-public class Plant {
+public abstract class Plant {
+    abstract void care();
 }
