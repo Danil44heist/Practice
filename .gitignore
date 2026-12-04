@@ -28,3 +28,23 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+# Build directories
+target/
+build/
+
+# Gradle
+.gradle/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
